@@ -1,4 +1,10 @@
-package PACKAGE_NAME;
+public class Bebek extends Hewan {
+    public Bebek ( String nama) {
+        super ( nama);
+    }
 
-public class Bebek {
+    @Override
+    public void bersuara () {
+        System . out . println ( nama + ": Kwek kwek!" );
+    }
 }

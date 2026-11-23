@@ -1,4 +1,18 @@
-package PACKAGE_NAME;
+public class persegi extends BangunDatar {
+    private double sisi;
 
-public class persegi {
+    public persegi(double sisi) {
+        super("Persegi");
+        this.sisi = sisi;
+    }
+
+    @Override
+    public double hitungluas() {
+        return sisi * sisi;
+    }
+
+    @Override
+    public double hitungKeliling() {
+        return 4 * sisi;
+    }
 }

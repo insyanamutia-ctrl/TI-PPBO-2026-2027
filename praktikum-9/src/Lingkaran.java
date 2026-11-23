@@ -1,4 +1,18 @@
-package PACKAGE_NAME;
+public class Lingkaran extends BangunDatar {
+    private double radius;
 
-public class Lingkaran {
+    public Lingkaran(double radius) {
+        super("Lingkaran");
+        this.radius = radius;
+    }
+
+    @Override
+    public double hitungluas() {
+        return Math.PI * radius * radius;
+    }
+
+    @Override
+    public double hitungKeliling() {
+        return 2 * Math.PI * radius;
+    }
 }
