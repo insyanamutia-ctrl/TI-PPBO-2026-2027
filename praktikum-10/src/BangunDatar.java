@@ -14,4 +14,4 @@ public abstract class BangunDatar {
         System . out . println ( "Luas : " + hitungLuas ());
         System . out . println ( "Keliling: " + hitungKeliling ());
          }
-}
+ }
