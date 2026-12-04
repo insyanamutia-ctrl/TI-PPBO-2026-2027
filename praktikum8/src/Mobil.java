@@ -6,7 +6,6 @@ public class Mobil extends Kendaraan {
         this.jumlahPintu = jumlahPintu;
     }
 
-    // Latihan 4: akses langsung atribut protected
     public void tampilkanInfo() {
         System.out.println("Merek: " + merek);
         System.out.println("Kecepatan Maks: " + kecepatanMaks + " km/jam");

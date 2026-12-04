@@ -5,16 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a94b1df8-3223-4eea-ba0a-2a91253acf19" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/praktimu-6/src/latihanClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/praktimu-6/src/mahasiswa.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/praktimu/praktimu.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Praktikum-4/src/Latihan2.java" beforeDir="false" afterPath="$PROJECT_DIR$/Praktikum-4/src/Latihan2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Praktikum-5/src/Latihan4.java" beforeDir="false" afterPath="$PROJECT_DIR$/Praktikum-5/src/Latihan4.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/production/Praktikum-5/Latihan4.class" beforeDir="false" afterPath="$PROJECT_DIR$/production/Praktikum-5/Latihan4.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/praktimu-6/latihanClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/production/praktimu-6/latihanClass.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/praktimu-6/mahasiswa.class" beforeDir="false" afterPath="$PROJECT_DIR$/production/praktimu-6/mahasiswa.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,60 +35,63 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Array2DDemo.executor": "Run",
-    "Application.ArrayDemo.executor": "Run",
-    "Application.BilanganTerbesar.executor": "Run",
-    "Application.BreakContinueDemo.executor": "Run",
-    "Application.DoWhileDemo.executor": "Run",
-    "Application.ForDemo.executor": "Run",
-    "Application.Ganjilgenap.executor": "Run",
-    "Application.HitungTarifListrik.executor": "Run",
-    "Application.IfDemo.executor": "Run",
-    "Application.KalkulatorMethod.executor": "Run",
-    "Application.KalkulatorSwitch.executor": "Run",
-    "Application.Latihan1.executor": "Run",
-    "Application.Latihan2.executor": "Run",
-    "Application.Latihan3.executor": "Run",
-    "Application.Latihan4.executor": "Run",
-    "Application.Latihan5.executor": "Run",
-    "Application.Latihan6.executor": "Run",
-    "Application.LogikaDemo.executor": "Run",
-    "Application.Makanansederhana.executor": "Run",
-    "Application.MethodArrayDemo.executor": "Run",
-    "Application.MethodDemo.executor": "Run",
-    "Application.MethodaArrayDemo.executor": "Run",
-    "Application.OperasiArray.executor": "Run",
-    "Application.OverloadingDemo.executor": "Run",
-    "Application.PengolahanNilaiKelas.executor": "Run",
-    "Application.PolaBintang.executor": "Run",
-    "Application.ReturnDemo.executor": "Run",
-    "Application.ScopeDemo.executor": "Run",
-    "Application.SwitchDemo.executor": "Run",
-    "Application.UmurdanStatus.executor": "Run",
-    "Application.WhileDemo.executor": "Run",
-    "Application.indeksmasatubuh.executor": "Run",
-    "Application.latihanClass.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/L13/TI-PPBO-2026-2027",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Array2DDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BilanganTerbesar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BreakContinueDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DaftarMahasiswa.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DoWhileDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ForDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ganjilgenap.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HitungTarifListrik.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IfDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.KalkulatorMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.KalkulatorSwitch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan5.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Latihan6.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LogikaDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Makanansederhana.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MethodArrayDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MethodDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MethodaArrayDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OperasiArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OverloadingDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PengolahanNilaiKelas.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PolaBintang.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReturnDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ScopeDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwitchDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TokoDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UmurdanStatus.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WhileDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.indeksmasatubuh.executor&quot;: &quot;Run&quot;,
+    &quot;Application.latihan2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.latihanClass.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/L13/TI-PPBO-2026-2027&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   },
-  "keyToStringList": {
-    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
-      "PLAIN_TEXT"
+  &quot;keyToStringList&quot;: {
+    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
+      &quot;PLAIN_TEXT&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\L13\TI-PPBO-2026-2027\Praktikum-3\src" />
